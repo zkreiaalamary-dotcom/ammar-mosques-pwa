@@ -1,0 +1,91 @@
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+@import '@fontsource/ibm-plex-sans-arabic/700.css';
+@import '@fontsource/amiri/400.css';
+@import '@fontsource/amiri/700.css';
+@import 'maplibre-gl/dist/maplibre-gl.css';
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .font-display-ar {
+    font-family: 'Amiri', 'IBM Plex Sans Arabic', serif;
+  }
+
+  .glass-panel {
+    background: var(--ammar-glass);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid var(--ammar-glass-border);
+    box-shadow: var(--ammar-shadow);
+  }
+
+  .surface-card {
+    background-color: var(--ammar-surface);
+    border: 1px solid var(--ammar-border);
+    box-shadow: var(--ammar-shadow);
+  }
+
+  .surface-muted {
+    background-color: var(--ammar-surface-alt);
+    border: 1px solid var(--ammar-border);
+  }
+
+  .arch-pattern {
+    background-image: radial-gradient(circle at 1px 1px, rgba(194, 162, 107, 0.16) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Custom MapLibre RTL controls polish */
+.maplibregl-popup-content {
+  background: var(--ammar-surface) !important;
+  color: var(--ammar-ink) !important;
+  border: 1px solid var(--ammar-border-strong) !important;
+  border-radius: 18px !important;
+  padding: 0 !important;
+  box-shadow: var(--ammar-shadow) !important;
+  font-family: 'IBM Plex Sans Arabic', sans-serif !important;
+  direction: rtl !important;
+}
+
+.maplibregl-popup-tip {
+  border-top-color: var(--ammar-surface) !important;
+}
+
+.maplibregl-ctrl-group {
+  background: var(--ammar-glass) !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--ammar-border) !important;
+  border-radius: 14px !important;
+  overflow: hidden;
+}
+
+.maplibregl-ctrl-group button {
+  color: var(--ammar-ink) !important;
+}
+
+/* Focus visibility for accessibility & elderly mode */
+:focus-visible {
+  outline: 2.5px solid var(--ammar-gold);
+  outline-offset: 2px;
+}
+
+[data-elderly='true'] button,
+[data-elderly='true'] a,
+[data-elderly='true'] input,
+[data-elderly='true'] select {
+  min-height: 48px;
+}

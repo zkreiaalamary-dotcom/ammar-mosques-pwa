@@ -1,0 +1,84 @@
+:root {
+  --ammar-primary: #234E3F;
+  --ammar-primary-hover: #1B3E32;
+  --ammar-secondary: #3A6B58;
+  --ammar-gold: #C2A26B;
+  --ammar-gold-soft: #E5CFA9;
+  --ammar-bg: #F8F4EC;
+  --ammar-surface: #FFFCF5;
+  --ammar-surface-alt: #EFE8DA;
+  --ammar-ink: #26221C;
+  --ammar-ink-muted: #696256;
+  --ammar-ink-soft: #8A8375;
+  --ammar-border: rgba(38, 34, 28, 0.10);
+  --ammar-border-strong: rgba(35, 78, 63, 0.22);
+  --ammar-glass: rgba(255, 252, 245, 0.78);
+  --ammar-glass-border: rgba(255, 255, 255, 0.55);
+  --ammar-shadow: 0 18px 44px -16px rgba(38, 34, 28, 0.12), 0 4px 12px -2px rgba(35, 78, 63, 0.06);
+  --ammar-danger: #B44338;
+  --ammar-warning: #B7791F;
+  --ammar-success: #246A4D;
+  --ammar-info: #2B5E78;
+  --ammar-font-scale: 1;
+}
+
+[data-theme='dark'] {
+  --ammar-bg: #151E1A;
+  --ammar-surface: #1B2722;
+  --ammar-surface-alt: #22312B;
+  --ammar-ink: #F4EFE6;
+  --ammar-ink-muted: #C2BBAE;
+  --ammar-ink-soft: #968F82;
+  --ammar-border: rgba(244, 239, 230, 0.10);
+  --ammar-border-strong: rgba(194, 162, 107, 0.28);
+  --ammar-glass: rgba(21, 30, 26, 0.78);
+  --ammar-glass-border: rgba(194, 162, 107, 0.18);
+  --ammar-shadow: 0 22px 54px -18px rgba(0, 0, 0, 0.55), 0 2px 10px rgba(0, 0, 0, 0.28);
+}
+
+[data-season='ramadan'] {
+  --ammar-gold: #D5AF64;
+  --ammar-gold-soft: #F3DFB2;
+}
+
+[data-elderly='true'] {
+  --ammar-font-scale: 1.18;
+}
+
+html {
+  font-size: calc(16px * var(--ammar-font-scale));
+  scroll-behavior: smooth;
+  direction: rtl;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--ammar-bg);
+  color: var(--ammar-ink);
+  font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color 260ms ease, color 260ms ease;
+}
+
+[data-motion='false'] *,
+[data-motion='false'] *::before,
+[data-motion='false'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

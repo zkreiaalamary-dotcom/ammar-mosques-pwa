@@ -1,0 +1,107 @@
+{
+  "passed": [
+    {
+      "name": "Home page loaded & hydrated",
+      "detail": "عمّار — عنايةٌ ببيوت الله تُرى أثرًا حيًّا."
+    },
+    {
+      "name": "Service Worker registered & active",
+      "detail": ""
+    },
+    {
+      "name": "Global Arabic Smart Search works",
+      "detail": "matched صيانة مكيف سبليت"
+    },
+    {
+      "name": "Local rule-based assistant responds",
+      "detail": ""
+    },
+    {
+      "name": "Explore view modes & filters",
+      "detail": ""
+    },
+    {
+      "name": "Geolocation API integrated & working",
+      "detail": ""
+    },
+    {
+      "name": "2D Architectural Blueprint fallback verified",
+      "detail": ""
+    },
+    {
+      "name": "Admin approved manager-submitted need",
+      "detail": ""
+    },
+    {
+      "name": "Contribution failure simulation verified",
+      "detail": ""
+    },
+    {
+      "name": "Demo cash contribution succeeded in browser",
+      "detail": ""
+    },
+    {
+      "name": "In-kind reservation QR generated",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 360x800 horizontal fit",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 390x844 horizontal fit",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 430x932 horizontal fit",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 768x1024 horizontal fit",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 1024x768 horizontal fit",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 1440x900 horizontal fit",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 1920x1080 horizontal fit",
+      "detail": ""
+    },
+    {
+      "name": "TRUE Offline full reload served via Service Worker",
+      "detail": ""
+    },
+    {
+      "name": "Offline contribution & IndexedDB persistence after offline reload",
+      "detail": ""
+    }
+  ],
+  "failed": [],
+  "externalRequests": [],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "buttonAudit": [],
+  "screenshots": [
+    "docs/screenshots/01-home-1440.png",
+    "docs/screenshots/02-explore-1440.png",
+    "docs/screenshots/03-atlas-map-1440.png",
+    "docs/screenshots/04-studio-3d-interior.png",
+    "docs/screenshots/05-studio-3d-night.png",
+    "docs/screenshots/06-mosque-detail-1440.png",
+    "docs/screenshots/07-need-impact-passport.png",
+    "docs/screenshots/08-manager-dashboard.png",
+    "docs/screenshots/09-admin-dashboard.png",
+    "docs/screenshots/10-journey-achievements.png",
+    "docs/screenshots/11-home-dark-ramadan.png",
+    "docs/screenshots/12-home-elderly-mode.png",
+    "docs/screenshots/viewport-360.png",
+    "docs/screenshots/viewport-390.png",
+    "docs/screenshots/viewport-768.png",
+    "docs/screenshots/viewport-1920.png"
+  ]
+}

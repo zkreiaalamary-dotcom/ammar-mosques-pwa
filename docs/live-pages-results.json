@@ -1,0 +1,79 @@
+{
+  "url": "https://zkreiaalamary-dotcom.github.io/ammar-mosques-pwa/",
+  "desktop": {
+    "passed": [
+      {
+        "name": "Live HTTPS root returns HTTP 200",
+        "detail": ""
+      },
+      {
+        "name": "Home hero rendered",
+        "detail": "عمّار — عنايةٌ ببيوت الله تُرى أثرًا حيًّا."
+      },
+      {
+        "name": "Home 3D WebGL canvas visible",
+        "detail": ""
+      },
+      {
+        "name": "PWA manifest & all icons valid (HTTP 200)",
+        "detail": "/ammar-mosques-pwa/"
+      },
+      {
+        "name": "Service Worker active on Pages scope",
+        "detail": "https://zkreiaalamary-dotcom.github.io/ammar-mosques-pwa/"
+      },
+      {
+        "name": "Atlas MapLibre GL canvas rendered on live URL",
+        "detail": ""
+      },
+      {
+        "name": "3D Studio interior cutaway works on live URL",
+        "detail": ""
+      },
+      {
+        "name": "All mosque gallery images loaded cleanly",
+        "detail": ""
+      },
+      {
+        "name": "Direct deep-link SPA routing works on GitHub Pages",
+        "detail": "HTTP 200"
+      },
+      {
+        "name": "Demo contribution + IndexedDB write succeeded on live URL",
+        "detail": ""
+      },
+      {
+        "name": "TRUE Offline reload on live GitHub Pages URL succeeded via Service Worker",
+        "detail": ""
+      }
+    ],
+    "failed": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  "mobile": {
+    "passed": [
+      {
+        "name": "Mobile 390x844 zero horizontal overflow",
+        "detail": ""
+      },
+      {
+        "name": "All mobile images loaded cleanly",
+        "detail": ""
+      },
+      {
+        "name": "Mobile Service Worker active for PWA install & offline",
+        "detail": ""
+      },
+      {
+        "name": "Mobile TRUE Offline reload succeeded",
+        "detail": ""
+      }
+    ],
+    "failed": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "pageErrors": []
+  }
+}

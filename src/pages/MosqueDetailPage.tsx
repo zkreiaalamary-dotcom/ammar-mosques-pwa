@@ -29,6 +29,7 @@ import {
 } from '@/components/ui/Primitives';
 import { getMosqueStats, getNeedRaisedAmount, useAmmarStore } from '@/store/useAmmarStore';
 import { estimateDistances } from '@/utils/geo';
+import { assetUrl } from '@/utils/assets';
 import { formatCurrency, formatDate, formatDateTime, mosqueImageUrl } from '@/utils/formatters';
 
 export function MosqueDetailPage() {
@@ -117,8 +118,8 @@ export function MosqueDetailPage() {
 
   const galleryImages = [
     mosqueImageUrl(mosque.imageKey),
-    '/images/interior-after.webp',
-    '/images/interior-before.webp',
+    assetUrl('images/interior-after.webp'),
+    assetUrl('images/interior-before.webp'),
   ];
 
   return (

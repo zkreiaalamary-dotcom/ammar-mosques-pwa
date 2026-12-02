@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Check, Copy, Share2 } from 'lucide-react';
 import { generateQrDataUrl } from '@/utils/exporters';
+import { absoluteAssetUrl } from '@/utils/assets';
 import { Button, Modal } from '../ui/Primitives';
 
 export function ShareModal({
@@ -20,7 +21,7 @@ export function ShareModal({
   const [copied, setCopied] = useState(false);
 
   const fullUrl =
-    typeof window !== 'undefined' ? `${window.location.origin}${urlPath}` : urlPath;
+    typeof window !== 'undefined' ? absoluteAssetUrl(urlPath) : urlPath;
 
   useEffect(() => {
     if (!open) return;

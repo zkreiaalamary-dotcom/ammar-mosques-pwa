@@ -14,6 +14,7 @@ import { useNavigate } from 'react-router-dom';
 import type { Contribution, Mosque, Need } from '@/db/schema';
 import { getMosqueStats } from '@/store/useAmmarStore';
 import { estimateDistances, SAUDI_CITY_CENTERS } from '@/utils/geo';
+import { absoluteAssetUrl } from '@/utils/assets';
 import { formatCurrency } from '@/utils/formatters';
 import { isWebGLAvailable } from '../three/mosqueZones';
 import { Button } from '../ui/Primitives';
@@ -113,9 +114,9 @@ export function SaudiAtlasMap({
       style: {
         version: 8,
         sources: {
-          arabia: { type: 'geojson', data: '/geo/arabia-countries.geojson' },
-          regions: { type: 'geojson', data: '/geo/saudi-regions.geojson' },
-          corridors: { type: 'geojson', data: '/geo/saudi-corridors.geojson' },
+          arabia: { type: 'geojson', data: absoluteAssetUrl('geo/arabia-countries.geojson') },
+          regions: { type: 'geojson', data: absoluteAssetUrl('geo/saudi-regions.geojson') },
+          corridors: { type: 'geojson', data: absoluteAssetUrl('geo/saudi-corridors.geojson') },
           mosques: {
             type: 'geojson',
             data: mosquesGeoJson,

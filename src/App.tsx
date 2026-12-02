@@ -75,7 +75,7 @@ export function App() {
   return (
     <MotionConfig reducedMotion={settings.motion ? 'user' : 'always'}>
       {showSplash && <SplashScreen onDone={handleSplashDone} />}
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <AppShell>
           {!initialized ? (
             <PageLoader />

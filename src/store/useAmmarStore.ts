@@ -632,7 +632,7 @@ export const useAmmarStore = create<AmmarStoreState>((set, get) => ({
               ...r,
               status: 'received' as const,
               receivedAt: nowIso,
-              proofPhoto: payload.proofPhoto || '/images/interior-after.webp',
+              proofPhoto: payload.proofPhoto || 'images/interior-after.webp',
               receiptProofNo: proofNo,
               thankYouNote: payload.thankYouNote || 'تم الاستلام بنجاح، جزاكم الله خيرًا.',
             }
@@ -654,7 +654,7 @@ export const useAmmarStore = create<AmmarStoreState>((set, get) => ({
               note: payload.thankYouNote || `استلام ${target.quantity} وحدة من ${target.donorName}`,
               actor: 'مدير المسجد',
               at: nowIso,
-              photo: payload.proofPhoto || '/images/interior-after.webp',
+              photo: payload.proofPhoto || 'images/interior-after.webp',
             },
           ],
         };
@@ -732,7 +732,7 @@ export const useAmmarStore = create<AmmarStoreState>((set, get) => ({
           reviewStatus: s.activeRole === 'admin' ? 'approved' : 'pending',
           published: s.activeRole === 'admin',
           executionStage: 'open',
-          photo: input.photo || '/images/interior-before.webp',
+          photo: input.photo || 'images/interior-before.webp',
           afterPhoto: '',
           createdAt: nowIso,
           updatedAt: nowIso,
@@ -897,7 +897,7 @@ export const useAmmarStore = create<AmmarStoreState>((set, get) => ({
 
       const needs = s.needs.map((n) => {
         if (n.id !== needId) return n;
-        const resolvedAfter = stage === 'completed' ? afterPhoto || n.afterPhoto || '/images/interior-after.webp' : n.afterPhoto;
+        const resolvedAfter = stage === 'completed' ? afterPhoto || n.afterPhoto || 'images/interior-after.webp' : n.afterPhoto;
         return {
           ...n,
           executionStage: stage,

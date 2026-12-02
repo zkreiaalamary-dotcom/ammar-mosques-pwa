@@ -1,9 +1,10 @@
 import { useState } from 'react';
 import { MoveHorizontal } from 'lucide-react';
+import { assetUrl } from '@/utils/assets';
 
 export function BeforeAfterSlider({
-  beforeSrc = '/images/interior-before.webp',
-  afterSrc = '/images/interior-after.webp',
+  beforeSrc = 'images/interior-before.webp',
+  afterSrc = 'images/interior-after.webp',
   beforeLabel = 'قبل الإعمار',
   afterLabel = 'بعد الإعمار',
   heightClass = 'h-64 sm:h-80',
@@ -15,11 +16,13 @@ export function BeforeAfterSlider({
   heightClass?: string;
 }) {
   const [percent, setPercent] = useState(52);
+  const resolvedBefore = assetUrl(beforeSrc);
+  const resolvedAfter = assetUrl(afterSrc);
 
   return (
     <div className={`relative w-full overflow-hidden rounded-3xl border border-[var(--ammar-border)] select-none ${heightClass}`}>
       <img
-        src={afterSrc}
+        src={resolvedAfter}
         alt={afterLabel}
         className="absolute inset-0 h-full w-full object-cover"
         draggable={false}
@@ -29,7 +32,7 @@ export function BeforeAfterSlider({
         style={{ clipPath: `inset(0 0 0 ${100 - percent}%)` }}
       >
         <img
-          src={beforeSrc}
+          src={resolvedBefore}
           alt={beforeLabel}
           className="h-full w-full object-cover"
           draggable={false}

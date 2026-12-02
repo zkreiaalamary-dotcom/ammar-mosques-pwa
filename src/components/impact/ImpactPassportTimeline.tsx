@@ -97,8 +97,8 @@ export function ImpactPassportTimeline({ need }: { need: Need }) {
           </span>
         </div>
         <BeforeAfterSlider
-          beforeSrc={need.photo || '/images/interior-before.webp'}
-          afterSrc={need.afterPhoto || '/images/interior-after.webp'}
+          beforeSrc={need.photo || 'images/interior-before.webp'}
+          afterSrc={need.afterPhoto || 'images/interior-after.webp'}
           heightClass="h-56 sm:h-72"
         />
       </div>

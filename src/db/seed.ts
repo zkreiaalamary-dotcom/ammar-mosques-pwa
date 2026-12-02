@@ -784,7 +784,7 @@ export function createSeedData(now = Date.UTC(2026, 11, 2, 11, 0, 0)): AmmarData
             note: 'تم توثيق الحالة بعد الإنجاز وتحديث النموذج ثلاثي الأبعاد',
             actor: 'مدير المسجد',
             at: isoAgo(1),
-            photo: '/images/interior-after.webp',
+            photo: 'images/interior-after.webp',
           });
         }
 
@@ -804,8 +804,8 @@ export function createSeedData(now = Date.UTC(2026, 11, 2, 11, 0, 0)): AmmarData
           reviewStatus,
           published: reviewStatus === 'approved',
           executionStage,
-          photo: '/images/interior-before.webp',
-          afterPhoto: executionStage === 'completed' ? '/images/interior-after.webp' : '',
+          photo: 'images/interior-before.webp',
+          afterPhoto: executionStage === 'completed' ? 'images/interior-after.webp' : '',
           createdAt,
           updatedAt: isoAgo(1),
           seasonal: category === 'تجهيزات رمضان',
@@ -905,7 +905,7 @@ export function createSeedData(now = Date.UTC(2026, 11, 2, 11, 0, 0)): AmmarData
       expiresAt: new Date(now + item.daysOffset * day).toISOString(),
       createdAt: isoAgo(4 + idx),
       receivedAt: item.status === 'received' ? isoAgo(2) : undefined,
-      proofPhoto: item.status === 'received' ? '/images/interior-after.webp' : undefined,
+      proofPhoto: item.status === 'received' ? 'images/interior-after.webp' : undefined,
       receiptProofNo: item.status === 'received' ? `RCV-${2100 + idx}` : undefined,
       thankYouNote: item.status === 'received' ? 'جزاكم الله خيرًا، تم الاستلام والتوثيق بنجاح.' : undefined,
     });

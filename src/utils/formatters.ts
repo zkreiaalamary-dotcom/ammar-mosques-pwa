@@ -1,3 +1,5 @@
+import { assetUrl } from './assets';
+
 export function formatCurrency(value: number): string {
   return (
     new Intl.NumberFormat('ar-SA-u-nu-latn', {
@@ -38,14 +40,14 @@ export function formatDateTime(iso: string): string {
 
 export function mosqueImageUrl(imageKey: string): string {
   const map: Record<string, string> = {
-    najdi: '/images/mosque-najdi.webp',
-    hejazi: '/images/mosque-hejazi.webp',
-    madinah: '/images/mosque-madinah.webp',
-    taif: '/images/mosque-taif.webp',
-    eastern: '/images/mosque-eastern.webp',
-    asir: '/images/mosque-asir.webp',
+    najdi: 'images/mosque-najdi.webp',
+    hejazi: 'images/mosque-hejazi.webp',
+    madinah: 'images/mosque-madinah.webp',
+    taif: 'images/mosque-taif.webp',
+    eastern: 'images/mosque-eastern.webp',
+    asir: 'images/mosque-asir.webp',
   };
-  return map[imageKey] ?? '/images/mosque-najdi.webp';
+  return assetUrl(map[imageKey] ?? 'images/mosque-najdi.webp');
 }
 
 export function formatCountdown(expiresIso: string, nowMs = Date.now()): string {

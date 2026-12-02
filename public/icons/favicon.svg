@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#234E3F"/>
+      <stop offset="100%" stop-color="#152F26"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="28" y1="20" x2="92" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5CFA9"/>
+      <stop offset="55%" stop-color="#C2A26B"/>
+      <stop offset="100%" stop-color="#A9874E"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#bg)"/>
+  <rect x="6" y="6" width="108" height="108" rx="23" stroke="url(#gold)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Outer geometric mihrab arch -->
+  <path d="M32 92V56C32 39 44 26 60 21C76 26 88 39 88 56V92" stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner sanctuary arch -->
+  <path d="M44 92V61C44 49.5 51 41 60 37.5C69 41 76 49.5 76 61V92" stroke="#FFFCF5" stroke-opacity="0.88" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Minaret spire / finial -->
+  <path d="M60 13V21" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Architectural crescent -->
+  <path d="M63.5 50.5C60.5 51.3 58.3 54 58.3 57.2C58.3 60.8 61.2 63.7 64.8 63.7C66.4 63.7 67.8 63.1 68.9 62.2C67.4 64.9 64.5 66.7 61.2 66.7C56.3 66.7 52.3 62.7 52.3 57.8C52.3 53.1 56 49.2 60.7 48.9C61.8 48.8 62.8 49.5 63.5 50.5Z" fill="url(#gold)"/>
+  <!-- Plinth baseline -->
+  <path d="M24 92H96" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="60" cy="79" r="3.2" fill="url(#gold)"/>
+</svg>

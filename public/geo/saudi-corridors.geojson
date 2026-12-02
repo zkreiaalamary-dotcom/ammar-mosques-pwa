@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "label": "محور جدة — مكة — الطائف" },
+      "geometry": { "type": "LineString", "coordinates": [[39.1728, 21.5433], [39.8262, 21.4225], [40.38, 21.36], [40.4262, 21.2854]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "label": "محور مكة — المدينة" },
+      "geometry": { "type": "LineString", "coordinates": [[39.8262, 21.4225], [39.35, 22.8], [39.6111, 24.4672]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "label": "محور الطائف — الرياض" },
+      "geometry": { "type": "LineString", "coordinates": [[40.4262, 21.2854], [43.5, 23.1], [46.6753, 24.7136]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "label": "محور الرياض — الدمام والخبر" },
+      "geometry": { "type": "LineString", "coordinates": [[46.6753, 24.7136], [48.6, 25.6], [50.1453, 26.3927]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "label": "محور الطائف — أبها" },
+      "geometry": { "type": "LineString", "coordinates": [[40.4262, 21.2854], [41.55, 19.9], [42.5053, 18.2164]] }
+    }
+  ]
+}
